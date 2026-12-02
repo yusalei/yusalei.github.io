@@ -1,563 +1,893 @@
-<!DOCTYPE html>
-
+<!DOCTYPE HTML>
 <html lang="en">
+
 <head>
-  <title>Lei (Max) Zhang - Personal Website</title>
-  <meta charset="utf-8">
-  <link rel="icon" type="image/png" href="files/ucsd.png">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name=description content="Lei (Max) Zhang">
-  <link rel="stylesheet" href="files/bootstrap.min.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
-  <link href="https://fonts.googleapis.com/css?family=Rubik:500|Lora|Average|Neuton" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Libre+Franklin:400,700&display=swap" rel="stylesheet">
+  <meta name="generator" content="HTML Tidy for Linux/x86 (vers 11 February 2007), see www.w3.org">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lobster&family=Merriweather:wght@700&family=Open+Sans:wght@700&family=Playfair+Display:wght@700&family=Poppins:wght@700&family=Roboto:wght@700&family=Lora:wght@700&family=Oswald:wght@700&family=Raleway:wght@700&family=Pacifico&display=swap"
+    rel="stylesheet">
+
+  <style type="text/css">
+    /* Design Credits: Jon Barron and Deepak Pathak and Tairan He*/
+    a {
+      color: #9a3412;
+      text-decoration: none;
+    }
+
+    a:focus,
+    a:hover {
+      color: #c2410c;
+      text-decoration: none;
+    }
+
+    a.prof-link {
+      color: #1772d0;
+    }
+
+    a.prof-link:focus,
+    a.prof-link:hover {
+      color: #ea580c;
+    }
+
+    body,
+    td,
+    th {
+      font-family: 'Inter', 'Titillium Web', Verdana, Helvetica, sans-serif;
+      font-size: 16px;
+      font-weight: 400
+    }
+
+    heading {
+      font-family: 'Inter', 'Titillium Web', Verdana, Helvetica, sans-serif;
+      font-size: 17px;
+      /* 19 */
+      font-weight: 600
+        /* 1000 */
+    }
+
+    hr {
+      border: 0;
+      height: 1px;
+      background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+    }
+
+    strong {
+      font-family: 'Inter', 'Titillium Web', Verdana, Helvetica, sans-serif;
+      font-size: 16px;
+      font-weight: 600
+        /* 800 */
+    }
+
+    strongred {
+      font-family: 'Inter', 'Titillium Web', Verdana, Helvetica, sans-serif;
+      color: 'red';
+      font-size: 16px
+    }
+
+    sectionheading {
+      font-family: 'Inter', 'Titillium Web', Verdana, Helvetica, sans-serif;
+      font-size: 22px;
+      font-weight: 600
+    }
+
+    pageheading {
+      font-family: 'Inter', 'Titillium Web', Verdana, Helvetica, sans-serif;
+      font-size: 38px;
+      font-weight: 400
+    }
+
+    .ImageBorder {
+      border-width: 1px;
+      border-color: Black;
+    }
+
+    .title-container {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    /* Select the desired font family for the English name */
+    .title-container .english-name {
+      font-family: 'Merriweather', serif;
+      /* Change 'Poppins' to any font from the list above */
+      font-size: 0.9em;
+      margin: 0;
+    }
+
+    /* Select the desired font family for the Chinese name */
+    .title-container .chinese-name {
+      font-family: 'LXGW WenKai', cursive;
+      font-weight: 700;
+      font-size: 1.1em;
+      color: #2c3e50;
+      text-shadow: 0.5px 0.5px 1px rgba(0, 0, 0, 0.1);
+    }
+
+    .pub-tabs {
+      padding: 6px 0 6px 10px;
+      font-family: 'Inter', 'Titillium Web', Verdana, Helvetica, sans-serif;
+      font-size: 16px;
+    }
+
+    .pub-tab {
+      background: none;
+      border: none;
+      padding: 2px 4px;
+      margin: 0;
+      cursor: pointer;
+      color: #888;
+      font-family: inherit;
+      font-size: inherit;
+      font-weight: 400;
+      transition: color 0.15s ease;
+    }
+
+    .pub-tab:hover {
+      color: #ea580c;
+    }
+
+    .pub-tab.active {
+      color: #c2410c;
+      font-weight: 600;
+      border-bottom: 2px solid #c2410c;
+    }
+
+    .pub-tab-divider {
+      color: #ccc;
+      margin: 0 6px;
+    }
+
+    #pubs-table tr.pub.full-only {
+      display: none;
+    }
+
+    #pubs-table.show-full tr.pub.full-only {
+      display: table-row;
+    }
+
+    #pubs-table .pub>td {
+      padding: 16px 10px;
+      font-size: 13.9px;
+      color: #444;
+      line-height: 1.55;
+    }
+
+    #pubs-table .pub>td strong {
+      font-size: inherit;
+    }
+
+    #pubs-table .pub papertitle {
+      display: inline-block;
+      font-size: 17px;
+      color: #1a1a1a;
+      font-weight: 600;
+      line-height: 1.35;
+      margin-bottom: 2px;
+    }
+
+    #pubs-table .pub a:hover papertitle {
+      color: #ea580c;
+    }
+
+    #pubs-table .pub strong:has(em) {
+      color: #2c5e2e;
+    }
+
+    #pubs-table .pub>td>a {
+      font-size: 14px;
+    }
+
+    #pubs-table .pub .tldr {
+      color: #666;
+      font-style: italic;
+    }
+
+    .svc-awards {
+      padding: 6px 10px 0 10px;
+      font-size: 13.7px;
+      color: #444;
+      line-height: 1.7;
+    }
+
+    .svc-awards h4 {
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin: 14px 0 6px 0;
+    }
+
+    .svc-awards h4:first-child {
+      margin-top: 4px;
+    }
+
+    .svc-row {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 4px;
+    }
+
+    .svc-row .svc-label {
+      flex: 0 0 95px;
+      font-weight: 500;
+      color: #777;
+    }
+
+    .svc-row .svc-content {
+      flex: 1;
+    }
+
+    .award-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 14px;
+      margin-bottom: 4px;
+    }
+
+    .award-row .award-year {
+      color: #888;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .about-text {
+      font-size: 15.5px;
+      color: #333;
+      line-height: 1.65;
+    }
+
+    .about-text p {
+      margin: 8px 0;
+    }
+
+    .about-text ul {
+      margin-top: -4px;
+      margin-bottom: 8px;
+    }
+
+    .about-text li {
+      margin-bottom: 3px;
+    }
+  </style>
+
+  <link rel="shortcut icon" href="images/apple-touch-ri-logo-white-120x120.png">
+  <script type="text/javascript" src="js/hidebib.js"></script>
+  <title>Lei (Max) Zhang</title>
+  <meta name="Lei (Max) Zhang" http-equiv="Content-Type" content="Lei (Max) Zhang">
+  <link href='https://fonts.googleapis.com/css?family=Titillium+Web:400,600,400italic,600italic,300,300italic'
+    rel='stylesheet' type='text/css'>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Start : Google Analytics Code -->
+  <!-- <script>
+    (function (i, s, o, g, r, a, m) {
+      i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+        (i[r].q = i[r].q || []).push(arguments)
+      }, i[r].l = 1 * new Date(); a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+    ga('create', 'UA-XXXXX-Y', 'auto');
+    ga('send', 'pageview');
+  </script> -->
+  <!-- End : Google Analytics Code -->
+  <!-- Scramble Script by Jeff Donahue -->
+  <script src="js/scramble.js"></script>
+  <!-- <link rel="stylesheet" href="styles.css"> -->
+  <!-- <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐳</text></svg>"> -->
+  <link rel="icon" href="images/ucsd.png" type="`image/png">
 </head>
 
-<style>
-
-:root {
-    --primary-color:#006A96;
-    --secondary-color: #536390;
-    --font-color: #46433A;
-    --bg-color: #F8FAFB;
-    --heading-color: #292922;
-}
-
-[data-theme="dark"] {
-    --primary-color: #66CCCC;
-    --secondary-color: #818cab;
-    --font-color: #CCCCCC;
-    --bg-color: #2C2C2C;
-    --heading-color: #818cab;
-}
-
-hr {
-  display: block;
-  margin-top: 2.5em;
-  margin-bottom: 0.5em;
-  margin-left: auto;
-  margin-right: auto;
-  border-style: inset;
-  border-width: .5px;
-}
-
-body {
-  background-color: var(--bg-color);
-  color: var(--font-color);
-  font-family: "Libre Franklin", sans-serif;
-  font-size: 1.4em;
-  line-height: 1.5;
-}
-
-a {
-    color: var(--primary-color);
-}
-a:hover {
-    color: var(--primary-color);
-}
-a:focus {
-  outline: none;
-  text-decoration: none;
-}
-
-.navbar-inverse {
-  border-radius: 0px;
-}
-
-.navbar{
-  padding: 10px 0;
-  background: #F8FAFB;
-  color: #fdfdfd;
-}
-
-
-.skip-link {
-  position: absolute;
-  top: -40px;
-  left: 0;
-  background: #000000;
-  color: white;
-  padding: 8px;
-  z-index: 100;
-}
-
-.skip-link:focus {
-  top: 0;
-}
-
-.news{
-  line-height: 1.85;
-  font-size: 1.1em;
-}
-
-.myheader{
-  font-family: "Rubik", sans-serif;
-  line-height:1.9em;
-  font-size: 1.3em;
-  border-bottom: 1.5px solid #CCDAE6;
-  margin-bottom: 10px;
-}
-
-/* Publications */                                                                                                                                                                                                                                                     
-.pub-entry {
-  background: var(--bg-color);
-  border: 1px solid #cdd8e8;
-  border-radius: 12px;
-  padding: 18px 18px 12px 20px;
-  margin-bottom: 1em;
-  transition: box-shadow 0.2s, border-left 0.2s;
-}
-.pub-entry:hover {
-  border-left-width: 3px;
-  border-left-color: var(--primary-color);
-  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.15);
-}
-.pub-entry:focus-within {
-  outline: none;
-}
-.pub-link:focus {
-  outline: none;
-  background: #e6edf5;
-  border-color: var(--primary-color);
-  color: var(--primary-color);
-}
-.pub-body { width: 100%; }
-.pub-badges { margin-bottom: 8px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-.venue-badge {
-  display: inline-block;
-  padding: 2px 10px;
-  border-radius: 20px;
-  font-size: 0.82em;
-  font-weight: 200;
-  color: #006A96;
-  background: #E6F2F9;
-  border: 1.0px solid #CCDAE6;
-  white-space: nowrap;
-}
-.venue-badge.award {
-  color: #d4880a;
-  border-color: #FDE68A;
-  background: #FEFCE8;
-}
-.venue-badge.meta-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  height: 23px;
-  padding: 0 5px;
-  background: #fff;
-  border: 1px solid #CCDAE6;
-  border-radius: 20px;
-  align-self: stretch;   /* 关键：和同一行其它 badge 自动等高对齐 */
-  overflow: hidden;    /* 确保 logo 不会溢出 badge 圆角 */
-  box-sizing: border-box;
-}
-.venue-badge.meta-badge img {
-  height: 27px;          /* logo 大小，按需在 13–18px 之间微调 */
-  width: auto;
-  display: block;
-}
-.venue-badge.adobe-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0 10px;              /* 两边留白 */
-  background: #fff;
-  border: 1px solid #CCDAE6;
-  border-radius: 20px;
-  align-self: stretch;          /* 和同行 badge 等高 */
-  box-sizing: border-box;
-}
-.venue-badge.adobe-badge img {
-  height: 22px;                 /* 缩小 logo，上下自然留白 */
-  width: auto;
-  display: block;
-}
-.venue-badge.seed-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0 10px;
-  background: #fff;
-  border: 1px solid #CCDAE6;
-  border-radius: 20px;
-  align-self: stretch;
-  box-sizing: border-box;
-}
-.venue-badge.seed-badge img {
-  height: 12px;        /* 这个字标偏宽,15px 左右比较合适 */
-  width: auto;
-  display: block;
-}
-.pub-title {
-  font-weight: 600;
-  color: #182B48;
-  text-decoration: none;
-  font-size: 1.15em;
-  line-height: 1.4;
-  display: block;
-  margin-bottom: 4px;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-}
-.pub-title:hover {color: #1a1a1a; }
-.pub-title:visited {
-  text-decoration: none !important;
-  outline: none;
-  color: var(--primary-color);
-}
-.pub-authors { color: #8BAFC9; font-size: 1.02em; margin-bottom: 3px; font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-weight: 350;}
-.pub-authors b { color: #2E4A6C; font-weight: 550; font-size: 0.98em; margin-bottom: 3px; font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;}
-.pub-venue { font-size: 1.02em; color: #5B7A97; margin-bottom: 10px; font-style: italic; font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;}
-.pub-links { display: flex; flex-wrap: wrap; gap: 7px; }
-.pub-link {
-  font-size: 0.84em;
-  color: #3a4a5a;
-  text-decoration: none;
-  border: 1px solid #b0bece;
-  border-radius: 8px;
-  padding: 3px 12px;
-  background: white;
-  white-space: nowrap;
-  transition: background 0.15s, border-color 0.15s;
-}
-.pub-link:hover {
-  background: #e6edf5;
-  border-color: var(--primary-color);
-  color: var(--primary-color);
-  text-decoration: none;
-}
-.pub-highlight { font-size: 0.88em; color: #fe6862; }
-
-[data-theme="dark"] .pub-entry { background: #2e3a4a; border-color: #3a4a5a; }
-[data-theme="dark"] .pub-title { color: #eee; }
-[data-theme="dark"] .pub-link { background: #3a4a5a; border-color: #4a5a6a; color: #ccc; }
-
-/* Experience */
-.exp-entry {                                                                                                                                                                                                                                                                 
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    margin-bottom: 1.2em;                                                                                                                                                                                                                                                      
-    padding: 12px 16px;
-    border-radius: 6px;                                                                                                                                                                                                                                                        
-    background: #f7f7f7;                                                                                                                                                                                                                                                       
-    border-bottom: 1px solid #e0e0e0;
-  }                                                                                                                                                                                                                                                                            
-  .exp-left { flex: 1; }
-  .exp-role { font-weight: 600; color: #1a1a1a; }                                                                                                                                                                                                                              
-  .exp-company {                                                                                                                                                                                                                                                               
-    color: #1a1a1a;                                                                                                                                                                                                                                                            
-    font-weight: 700;
-    text-decoration: none;                                                                                                                                                                                                                                                     
-  }               
-  .exp-company:hover {
-    text-decoration: underline;
-    color: #1a1a1a;
-  }                                                                                                                                                                                                                                         
-  .exp-mentor { color: #71797E; font-size: 0.95em; margin-top: 2px; }                                                                                                                                                                                                           
-  .exp-date {                                                                                                                                                                                                                                                                  
-    white-space: nowrap;                                                                                                                                                                                                                                                       
-    color: #2BAE66;
-    font-size: 0.95em;                                                                                                                                                                                                                                                         
-    margin-left: 16px;                                                                                                                                                                                                                                                         
-    padding-top: 2px;
-  } 
-
-/* Research */
-.research-entry {                                                                                                                                                                                                                                                            
-    margin-bottom: 0.8em;                                                                                                                                                                                                                                                      
-    padding: 12px 16px;                                                                                                                                                                                                                                                        
-    border-radius: 6px;
-    background: #f7f7f7;                                                                                                                                                                                                                                                       
-    border-bottom: 1px solid #e0e0e0;
-}                                                                                                                                                                                                                                                                            
-.research-title {
-    font-weight: 700;                                                                                                                                                                                                                                                          
-    color: #1a1a1a;
-    margin-bottom: 4px;
-}                                                                                                                                                                                                                                                                            
-.research-desc {
-    color: #71797E;                                                                                                                                                                                                                                                            
-    font-size: 0.95em;
-}      
-
-.bio-text{
-  font-size: 1.1em;
-}
-  
-.bio-text a {
-  text-decoration: underline;
-  text-decoration-color: rgba(37, 99, 235, 0.3);
-  text-underline-offset: 3px;
-  line-height: 1.85;
-}
-
-.bio-text a:hover {
-  text-decoration-color: var(--primary-color);
-}
-
-</style>
-
 <body>
-<a class="skip-link" href="#main">Skip to main</a>
-<!-- Navigation -->
-  <div style="height: 20px; background: var(--bg-color);"></div>
+  <div class="title-container" style="margin-bottom: 10px;">
+    <h1><span class="english-name">Lei (Max) Zhang</span>
 
-  <!-- Page Content -->
-  <div class="container">
-    <div class="row">
-    <!-- Entries Column -->
-      <div class="col-md-3" style="position: sticky; top: 20px; height: fit-content;">
-        <!-- Contact Info on the Sidebar and image -->
-        <div style="font-family: Libre Franklin, sans-serif; font-size: 28px;"><b>Lei (Max) Zhang</b></div><br>
-        <img class="img-responsive" src="files/photo-new-2.jpg" alt="" style="border-radius: 2%; width: 100%; max-width: 220px;"><br>
-        <p style="color: #2D4A6B; font-size: 0.98em;">
-          <b>Current:</b> Ph.D. Student, UCSD CSE<br>
-          <b>E-mail:</b> lez023 [at] ucsd.edu<br>
-        </p>
-        <p class="bio-text" style="color: #2D4A6B; font-size: 0.98em;">
-          <a href="https://www.linkedin.com/in/lei-zhang-122b05332/" rel="noopener" target="_blank">LinkedIn</a> |
-          <a href="https://scholar.google.com/citations?hl=en&user=aqwyG_YAAAAJ" rel="noopener" target="_blank">Google Scholar</a> |
-          <a href="https://x.com/llleizhang" rel="noopener" target="_blank">X</a> |
-          <a href="files/pdfs/Resume_Lei.pdf" rel="noopener" target="_blank">CV</a>
-        </p>
+      <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont/style.css" /> -->
+      <!-- <span style="font-family: 'LXGW WenKai', cursive; font-size: 1.1em;">张磊</span> -->
+      <!-- <span style="font-family: 'SJXingkai', cursive;">张磊</span> -->
 
-      </div>
 
-      <!-- main info -->
-      <div class="col-md-9" id="main" >
+  </div>
+  <table
+    style="width:100%;max-width:820px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;margin-top:5px;">
+    <tbody>
+      <tr style="padding:0px">
+        <td style="padding:0px">
+          <table
+            style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+            <tbody>
+              <tr style="padding:0px">
+                <td class="about-text" style="padding:2.5%;width:60%;vertical-align:middle;">
+                  <p>Hey! I am Lei. I am now a Ph.D. Candidate at UC San Diego, advised by <a
+                      class="prof-link" href="https://cseweb.ucsd.edu/~jmcauley/">Prof. Julian McAuley</a>.
+                  </p>
 
-      <div style="text-align:left;">
-        <br>
-        <br>
-        <p class="bio-text" style="color: #2D4A6B">
-          I am a third-year Ph.D. student in Computer Science & Engineering
-          at <a href="https://www.ucsd.edu/">University of California San Diego</a>, working
-          with <a href="https://cseweb.ucsd.edu/~jmcauley/">Prof. Julian McAuley</a> on tackling
-          challenges in today’s multimodal large language model and agent harness. Before that, I earned BS in
-          Software Engineering from <a href="https://www.scut.edu.cn/en/">South China University of Technology</a>
-          and MS in Computer Science from <a href="https://www.zju.edu.cn/english/">Zhejiang University</a>. I am recognized as a &#127894; Notable Reviewer at <a href="https://iclr.cc/Conferences/2025/Reviewers">ICLR</a>.<br><br>
-          I am also a research intern at <img src="files/nvidia-logo.svg" style="height: 15px; margin: -3px 2px 0px 0px; display: inline; vertical-align: middle;"><a href="https://www.nvidia.com/en-us/research/">NVIDIA Research</a> collborated with <a href="https://sites.google.com/site/yhrspace/home">Hanrong Ye</a> and <a href="https://research.nvidia.com/person/pavlo-molchanov">Pavlo Molchanov</a>. I had also spent time as a research scientist intern at <img src="files/meta-logo.svg" style="height: 35px; margin: -4px -6px 0px -8px; display: inline; vertical-align: middle;"><a href="https://research.facebook.com/">Meta GenAI</a> mentored by <a href="https://zechenghe.github.io/">Zecheng He</a>.
-        </p>
-      </div>
+                  <p>
+                    Prior to this, I received my B.E. degree in Software Engineering from South China University of Technology and M.E. degree in Computer Science 
+                    from Zhejiang University.
+                  </p>
 
-    <div style="margin-top: 3vh; text-align:left;">                                                                                                                                                                                                                              
-      <div class="myheader" style="color: #182B48">                                                                                                                                                                                                                                                     
-        <b>Research</b>                                                                                                                                                                                                                                                          
-      </div>                                                                                                                                                                                                                                                                     
-                                                                                                                                                                                                                                                                                
-      <div class="news" style="color: #2D4A6B"><b>Multimodal Intelligence</b> — Advancing the native capabilities of multimodal models to empower them with more sophisticated reasoning abilities in understanding and generation through scalable data-centric training methodlogy.</div>                       
-      <!-- <div class="news" style="color: #2D4A6B"><b>Scalable Training Methodology</b> — Developing data curation, synthesis, evaluation and training strategies to scale multimodal models toward stronger and more generalizable intelligence.</div> -->
-      <div class="news" style="color: #2D4A6B"><b>Agent Harness</b> — Building inference-time scaffold and training-time environment to advance the agentic wisdom of frontier model on challenging tasks.</div>
-      
-    </div>          
-      <div style="margin-top:3vh; text-align:left;">
-        <!--Title-->
-        <div class="myheader" style="color: #182B48">
-          <b>Selected Publications</b>
-        </div>
-        <!--Content-->
-        <p class="bio-text">
-          For a complete list of publications, please visit my <a href="https://scholar.google.com/citations?hl=en&user=aqwyG_YAAAAJ" rel="noopener" target="_blank">Google Scholar</a>.
-        </p>
+                  <p>
+                    I also spent great times as research intern in Meta MSL with <a class="prof-link" href="https://zechenghe.github.io/">Zecheng He</a> 
+                    and Nvidia Research with <a class="prof-link" href="https://sites.google.com/site/yhrspace/home">Hanrong Ye</a> 
+                    and <a class="prof-link" href="https://research.nvidia.com/person/pavlo-molchanov">Pavlo Molchanov</a>.
+                  </p>
 
-        <div class="pub-entry">
-          <div class="pub-body">
-            <div class="pub-badges">
-              <span class="venue-badge">Preprint</span>
-              <a class="venue-badge award" href="https://huggingface.co/papers/2610.18784" target="_blank">#2 Paper of the day</a>
-            </div>
-            <a class="pub-title" style="color: #182B48;" href="https://arxiv.org/abs/2610.18784">Pack Light, CarryOn: Building Object-Oriented Context for Long-Horizon Agents</a>
-            <div class="pub-authors">Yuchen Lu,&#8194;Julian McAuley,&#8194;<b>Lei Zhang<sup>†</sup></b></div>
-            <div class="pub-venue">arXiv preprint, 2026</div>
-            <!-- <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2604.04746">Paper</a>
-            </div> -->
+                  <p style="text-align:left;margin-top:15px;">
+                    <a href="mailto:lez023@ucsd.edu"><img src="images/mail.svg" alt="Email"
+                        style="vertical-align:middle;" width="24" height="24"></a> &nbsp/&nbsp
+                    <a href="https://scholar.google.com/citations?hl=en&user=aqwyG_YAAAAJ"><img
+                        src="images/google-scholar.svg" alt="Google Scholar" style="vertical-align:middle;" width="24"
+                        height="24"></a> &nbsp/&nbsp
+                    <a href="https://www.linkedin.com/in/lei-zhang-122b05332/"><img src="images/linkedin.png"
+                        alt="LinkedIn" style="vertical-align:middle;" width="18" height="18"></a> &nbsp/&nbsp
+                    <a href="https://x.com/llleizhang"><img src="images/twitter.svg" alt="Twitter"
+                        style="vertical-align:middle;" width="30" height="30"></a> &nbsp/&nbsp
+                    <a href="https://www.instagram.com/leiiicheung/"><img src="images/instagram.svg" alt="Instagram"
+                        style="vertical-align:middle;" width="26" height="26"></a> &nbsp/&nbsp
+                    <a href="file/Resume_Lei.pdf"><img src="images/resume.png" alt="resume"
+                        style="vertical-align:middle;" width="22" height="22"></a>
+                  </p>
+                </td>
+                <td style="padding:1% 10px 1% 1%;width:40%;max-width:40%;vertical-align:middle">
+                  <a href="images/me_studio_3x4_cropped.png"><img style="width:80%;max-width:85%" alt="profile photo"
+                      src="images/me_studio_3x4_cropped.png" class="hoverZoomLink"></a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!--************************************* Research Interests *************************************************-->
+          <table
+            style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;margin-top:-5px;">
+            <tbody>
+              <tr>
+                <td class="about-text" style="padding:8px 2.5%;width:100%;vertical-align:middle">
+                  <p>
+                    My research focuses on <strong>scaling native and agentic intelligence</strong> along complementary axes:
+                  </p>
+                  <ul style="margin-left: 10px; margin-top: -10px;">
+                    <li><strong>Post- / Mid-training</strong> (<a
+                        href="https://arxiv.org/abs/2604.04746">Think in Strokes</a>, <a href="https://iclr.cc/virtual/2025/poster/27973">LLaVA-MoD</a>, 
+                        <a href="https://arxiv.org/pdf/2608.24646">OPSD</a>): how to advance unified multimodal reasoning through scalable post- and mid-training supervision.</li>
+                    <li><strong>Inference-time Harness</strong> (<a href="https://arxiv.org/abs/2610.18784">CarryOn</a>): scaling agent capabilities through structured context and
+                    adaptive compute allocation.</li>
+                  </ul>
+                  <p style="margin-top: -5px;">
+                    Most broadly, I am interested in Physical AI and Resursive Self-Improvement, exploring how agents can acquire new capabilities
+                    through interaction with digital and physical environments, and continuously improve themselves through a closed loop of reasoning, acting,
+                    and learning.
+                  </p>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+
+          <hr style="margin: 30px 0;">
+
+          <!-- ************************************* News *************************************************
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+            <tbody>
+              <tr>
+                <td>
+                  <sectionheading>&nbsp;&nbsp;News</sectionheading>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+            <tbody>
+              <tr>
+                <td style="padding:8px;width:100%;vertical-align:middle">
+                  <ul style="list-style-type: none; padding: 0; margin: 0;">
+                    <li style="margin-bottom: 10px;">
+                      <table style="width:100%;">
+                        <tr>
+                          <td style="width:120px;vertical-align:top;"><strong>[Sep 2025]</strong></td>
+                          <td><a href="https://www.k2think.ai/">K2-Think</a> is out, an open model trained on fully open SFT+RL data reaching 90.8% on AIME24.</td>
+                        </tr>
+                      </table>
+                    </li>
+                    <li style="margin-bottom: 10px;">
+                      <table style="width:100%;">
+                        <tr>
+                          <td style="width:120px;vertical-align:top;"><strong>[June 2025]</strong></td>
+                          <td>Excited to share <a href="https://arxiv.org/abs/2506.14965">Guru</a>, studying RL for reasoning beyond math and code.</td>
+                        </tr>
+                      </table>
+                    </li>
+                    <li style="margin-bottom: 10px;">
+                      <table style="width:100%;">
+                        <tr>
+                          <td style="width:120px;vertical-align:top;"><strong>[Sep 2024]</strong></td>
+                          <td>Started my PhD at UCSD!</td>
+                        </tr>
+                      </table>
+                    </li>
+                  </ul>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <hr style="margin: 30px 0;"> -->
+
+          <!--************************************* Publications *************************************************-->
+          <table
+            style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+            <tbody>
+              <tr>
+                <!-- <td style="padding:20px;width:100%;vertical-align:middle">
+                  <heading>Publications</heading>
+                </td> -->
+              <tr>
+                <td>
+                  <sectionheading>&nbsp;&nbsp;Selected Publications</sectionheading>
+                </td>
+              </tr>
+
+      </tr>
+    </tbody>
+  </table>
+  <div class="pub-tabs">
+    <button class="pub-tab active" data-tab="selected" onclick="showPubs('selected')">Selected Projects</button>
+    <span class="pub-tab-divider">|</span>
+    <button class="pub-tab" data-tab="full" onclick="showPubs('full')">Full List</button>
+  </div>
+  <p style="padding:0 10px;margin:0 0 4px 0;font-size:14px;color:#888;font-style:italic;">
+    * equal contribution; ^ core contribution; <sup>&dagger;</sup> equal advising.
+  </p>
+  <table id="pubs-table"
+    style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+    <tbody>
+      <tr class="pub full-only">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="">
+            <strong>
+              <papertitle>Variance-aware Sequence Policy Optimization</papertitle>
+            </strong>
+          </a>
+          <br>
+          Fangxun Shu*, <strong>Lei Zhang*</strong>, Yongjie Ye, Yue Liao, Haiyang Guo, Gengyuan Liu, Liang Xiao, 
+          Shuicheng Yan, Chao Feng, Julian McAuley
+          <br>
+          <strong><em>AAAI 2027</em></strong>
+        </td>
+      </tr>
+
+      <tr class="pub pub-selected">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://arxiv.org/abs/2610.18784">
+            <strong>
+              <papertitle>Pack Light, CarryOn: Building Object-Oriented Context for Long-Horizon Agents</papertitle>
+            </strong>
+          </a>
+          <br>
+          Yuchen Lu, Julian McAuley<sup>&dagger;</sup>, <strong>Lei Zhang<sup>&dagger;</sup></strong>
+          <br>
+          <strong><em>Preprint 2026</em></strong>
+          <br>
+          <a href="https://huggingface.co/papers/2610.18784">#2 HuggingFace Daily Paper</a>
+          <br>
+          <span class="tldr">TL;DR: Rethinking agent context as reusable task objects rather than interaction histories, 
+          enabling more effective and token-efficient execution of long-horizon tasks.</span>
+        </td>
+      </tr>
+
+      <tr class="pub pub-selected">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://arxiv.org/abs/2604.04746">
+            <strong>
+              <papertitle>Think in Strokes, Not Pixels: Process-driven Image Generation via Interleaved Reasoning</papertitle>
+            </strong>
+          </a>
+          <br>
+          <strong>Lei Zhang</strong>, Junjiao Tian, Zhipeng Fan, Kunpeng Li, Jialiang Wang, Weifeng Chen, Markos Georgopoulos, Felix Juefei-Xu, Manling Li, 
+          Julian McAuley, Zecheng He
+          <br>
+          <strong><em>ECCV</em> 2026</strong>
+          <br>
+          <a href="https://huggingface.co/papers/2604.04746">#1 HuggingFace Daily Paper</a> |
+          <a href="https://www.deeplearning.ai/the-batch/planning-generated-images-in-stages">DeepLearning.AI</a> |
+          <a
+            href="https://ai.meta.com/research/publications/think-in-strokes-not-pixels-process-driven-image-generation-via-interleaved-reasoning/"><img src="images/meta-logo.svg" alt="meta"
+                        style="width:58px;height:auto;vertical-align:middle;transform:translateY(-2px);"></a>
+          <br><span class="tldr">TL;DR: Empowering unified multimodal models to generate images through iterative planning, drafting, reflection, 
+            and refinement, grounding visual reasoning in evolving intermediate visual states.</span>
+        </td>
+      </tr>
+
+      <tr class="pub pub-selected">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://arxiv.org/pdf/2608.24646">
+            <strong>
+              <papertitle>On-Policy Self-Distillation in Diffusion Models</papertitle>
+            </strong>
+          </a>
+          <br>
+          DiffusionOPSD Team
+          <br>
+          <strong><em>Technical Report</em></strong>
+          <br>
+          <a><img src="images/seed-logo.svg" alt="meta"
+                        style="width:58px;height:auto;vertical-align:middle;transform:translateY(-2px);"></a>
+          <br>
+          <span class="tldr">TL;DR: Transforming image-level rewards into intermediate self-distillation targets along 
+            on-policy denoising trajectories for more effective and computationally efficient diffusion model post-training.</span>
+        </td>
+      </tr>
+
+      <tr class="pub full-only">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://arxiv.org/abs/2606.00408">
+            <strong>
+              <papertitle>Masking Stale Obeservations Helps Search Agents - Until It Doesn't: A Regime Map and Its Mechanism</papertitle>
+            </strong>
+          </a>
+          <br>
+          Haoxiang Zhang^, Qixin Xu^, Zhuofeng Li^, <strong>Lei Zhang^</strong>, Pengcheng Jiang, Caiming Xiong, Yu Zhang, Julian McAuley
+          <br>
+          <strong><em>EMNLP 2026</em></strong>
+        </td>
+      </tr>
+
+      <tr class="pub pub-selected">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://openreview.net/pdf?id=uWtLOy35WD">
+            <strong>
+              <papertitle>LLaVA-MoD: Making LLaVA Tiny via MoE Knowledge Distillation
+              </papertitle>
+            </strong>
+          </a>
+          <br>
+          Fangxun Shu^, Yue Liao^, <strong>Lei Zhang^</strong>, Le Zhuo^, Chenning Xu^, Guanghao Zhang, Haonan Shi, Weilong Dai, Zhong Tao, 
+          Zhelun Yu, Wanggui He, Siming Fu, Haoyuan Li, Si Liu, Hongsheng Li, Hao Jiang
+          <br>
+          <strong><em>ICLR 2025</em></strong>
+          <br>
+          <span class="tldr">TL;DR: Building compact yet powerful multimodal language models through sparse mixture-of-experts 
+            architectures and progressive distillation of both knowledge and preferences from larger models.</span>
+        </td>
+      </tr>
+
+      <tr class="pub full-only">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/ca96d34b583999a43e75d54a4146b083-Paper-Conference.pdf">
+            <strong>
+              <papertitle>Autoregressive Pretraining with Mamba in Vision</papertitle>
+            </strong>
+          </a>
+          <br>
+          Sucheng Ren, Xianhang Li, Haoqin Tu, Feng Wang, Fangxun Shu, <strong>Lei Zhang</strong>, Jieru Mei, Linjie Yang, Peng Wang, Heng Wang, Alan Yuille, Cihang Xie
+          <br>
+          <strong><em>ICLR 2025</em></strong>
+          <br>
+        </td>
+      </tr>
+
+      <tr class="pub full-only">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://arxiv.org/pdf/2407.07614.pdf">
+            <strong>
+              <papertitle>MARS: Mixture of Auto-Regressive Models for Fine-grained Text-to-image Synthesis</papertitle>
+            </strong>
+          </a>
+          <br>
+          Wanggui He, Siming Fu, Mushui Liu, Xierui Wang, Wenyi Xiao, Fangxun Shu, Yi Wang, <strong>Lei Zhang</strong>, Zhelun Yu, Haoyuan Li, Ziwei Huang, Leilei Gan, Hao Jiang
+          <br>
+          <strong><em>AAAI 2025</em></strong>
+          <br>
+        </td>
+      </tr>
+
+      <tr class="pub full-only">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://arxiv.org/pdf/2412.10432">
+            <strong>
+              <papertitle>Imitate Before Detect: Aligning Machine Stylistic Preference for Machine-Revised Text Detection</papertitle>
+            </strong>
+          </a>
+          <br>
+          Jiaqi Chen, Xiaoye Zhu, Tianyang Liu, Ying Chen, Xinhui Chen, Yiwen Yuan, Chak Tou Leong, Zuchao Li, Tang Long, <strong>Lei Zhang</strong>, Chenyu Yan, Guanghao Mei, Jie Zhang, Lefei Zhang
+          <br>
+          <strong><em>AAAI 2025</em> (Oral)</strong>
+          <br>
+        </td>
+      </tr>
+
+      <tr class="pub pub-selected">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://arxiv.org/pdf/2312.06720.pdf">
+            <strong>
+              <papertitle>Audio-Visual LLM for Video Understanding</papertitle>
+            </strong>
+          </a>
+          <br>
+          Fangxun Shu*, <strong>Lei Zhang*</strong>, Hao Jiang, Cihang Xie
+          <br>
+          <strong><em>Technical Report</em></strong>
+          <br>
+          <span class="tldr">TL;DR: Enabling holistic video understanding 
+            by jointly learning visual and auditory representations through modality-augmented training and large-scale multimodal instruction tuning.</span>
+        </td>
+      </tr>
+
+      <tr class="pub pub-selected">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://arxiv.org/pdf/2312.06726.pdf">
+            <strong>
+              <papertitle>Filter & Align: Leveraging Human Knowledge to Curate Image-Text Data</papertitle>
+            </strong>
+          </a>
+          <br>
+          <strong>Lei Zhang</strong>, Fangxun Shu, Tianyang Liu, Sucheng Ren, Hao Jiang, Cihang Xie
+          <br>
+          <strong><em>Technical Report</em></strong>
+          <br>
+          <span class="tldr">TL;DR: Learning human preferences for image-text alignment to curate high-quality 
+            training data, reducing dataset size by up to 90% while preserving or improving model performance.</span>
+        </td>
+      </tr>
+
+      <tr class="pub pub-selected">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Zhang_Towards_Fairness-aware_Adversarial_Network_Pruning_ICCV_2023_paper.pdf">
+            <strong>
+              <papertitle>Towards Fairness-aware Adversarial Network Pruning</papertitle>
+            </strong>
+          </a>
+          <br>
+          <strong>Lei Zhang</strong>, Zhibo Wang, Xiaowei Dong, Yunhe Feng, Xiaoyi Pang, Zhifei Zhang, Kui Ren
+          <br>
+          <strong><em>ICCV 2023</em></strong>
+          <br>
+          <a href="https://research.adobe.com/news/adobe-research-at-iccv-2023/"><img src="images/adobe-logo.svg" alt="meta"
+                        style="width:52px;height:auto;vertical-align:middle;transform:translateY(-2px);"></a>
+          <br><span class="tldr">TL;DR: Unifying network compression and algorithmic fairness through end-to-end adversarial optimization, 
+            achieving compact models without compromising predictive accuracy or amplifying demographic biases.</span>
+        </td>
+      </tr>
+
+      <tr class="pub pub-selected">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Zhang_Accelerating_Dataset_Distillation_via_Model_Augmentation_CVPR_2023_paper.pdf">
+            <strong>
+              <papertitle>Accelerating Dataset Distillation via Model Augmentation</papertitle>
+            </strong>
+          </a>
+          <br>
+          <strong>Lei Zhang</strong>, Jie Zhang, Bowen Lei, Subhabrata Mukherjee, Xiang Pan, Bo Zhao, Caiwen Ding, Li Yao, Dongkuan Xu
+          <br>
+          <strong><em>CVPR 2023</em> (Highlight)</strong>
+          <br><span class="tldr">TL;DR: Accelerating dataset distillation by diversifying model parameter spaces through model augmentation, 
+            achieving up to 20× speedup while maintaining competitive performance.</span>
+        </td>
+      </tr>
+
+      <tr class="pub full-only">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://ieeexplore.ieee.org/document/9897634">
+            <strong>
+              <papertitle>Adversarial Examples for Good: Adversarial Examples Guided Imbalanced Learning</papertitle>
+            </strong>
+          </a>
+          <br>
+          Jie Zhang*, <strong>Lei Zhang*</strong>, Gang Li, Chao Wu
+          <br>
+          <strong><em>ICIP 2022</em></strong>
+          <br>
+        </td>
+      </tr>
+
+      <tr class="pub full-only">
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Zhang_Towards_Efficient_Data_Free_Black-Box_Adversarial_Attack_CVPR_2022_paper.pdf">
+            <strong>
+              <papertitle>Towards Efficient Data-Free Black-Box Adversarial Attack</papertitle>
+            </strong>
+          </a>
+          <br>
+          Jie Zhang, Bo Li, Jianghe Xu, Shuang Wu, Shouhong Ding, <strong>Lei Zhang</strong>, Chao Wu
+          <br>
+          <strong><em>CVPR 2022</em></strong>
+          <br>
+        </td>
+      </tr>
+
+
+  </table>
+
+  <script>
+    function showPubs(mode) {
+      var table = document.getElementById('pubs-table');
+      if (mode === 'full') {
+        table.classList.add('show-full');
+      } else {
+        table.classList.remove('show-full');
+      }
+      var tabs = document.querySelectorAll('.pub-tab');
+      for (var i = 0; i < tabs.length; i++) {
+        if (tabs[i].dataset.tab === mode) {
+          tabs[i].classList.add('active');
+        } else {
+          tabs[i].classList.remove('active');
+        }
+      }
+    }
+
+    function toggleAuthors(key) {
+      var more = document.getElementById(key + '-more');
+      var ellipsis = document.getElementById(key + '-ellipsis');
+      if (more.style.display === 'none') {
+        more.style.display = 'inline';
+        ellipsis.style.display = 'none';
+      } else {
+        more.style.display = 'none';
+        ellipsis.style.display = 'inline';
+      }
+    }
+  </script>
+
+  <!--************************************* Projects *************************************************-->
+  <!-- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+    <tbody>
+      <tr>
+        <td style="padding:20px;width:100%;vertical-align:middle">
+          <sectionheading>&nbsp;&nbsp;Projects</sectionheading>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+    <tbody>
+
+      <tr>
+        <td style="padding:10px;width:25%;vertical-align:middle">
+          <div>
+            <img src='images/openagents.png' width="280">
           </div>
-        </div>
-        
-        
-        <div class="pub-entry">
-          <div class="pub-body">
-            <div class="pub-badges">
-              <span class="venue-badge">ECCV 2026</span>
-              <a class="venue-badge award" href="https://huggingface.co/papers/2604.04746" target="_blank">#1 Paper of the day</a>
-              <a class="venue-badge award" href="https://www.deeplearning.ai/the-batch/planning-generated-images-in-stages" target="_blank">DeepLearning.AI</a>
-              <a class="venue-badge meta-badge"
-                href="https://ai.meta.com/research/publications/think-in-strokes-not-pixels-process-driven-image-generation-via-interleaved-reasoning/"
-                target="_blank" rel="noopener" aria-label="Meta AI Research">
-                <img src="files/meta-logo.svg" alt="Meta">
-              </a>
-            </div>
-            <a class="pub-title" style="color: #182B48;" href="https://arxiv.org/abs/2604.04746">Think in Strokes, Not Pixels: Process-driven Image Generation via Interleaved Reasoning</a>
-            <div class="pub-authors"><b>Lei Zhang</b>,&#8194;Junjiao Tian,&#8194;Zhipeng Fan,&#8194;Kunpeng Li,&#8194;Jialiang Wang,&#8194;Weifeng Chen,&#8194;Markos Georgopoulos,&#8194;Felix Juefei-Xu,&#8194;Manling Li,&#8194;Julian McAuley,&#8194;Zecheng He</div>
-            <div class="pub-venue">European Conference on Computer Vision (ECCV), 2026</div>
-            <!-- <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2604.04746">Paper</a>
-            </div> -->
-          </div>
-        </div>
+        </td>
+        <td style="padding:10px;width:75%;vertical-align:middle">
+          <a href="https://github.com/xlang-ai/OpenAgents">
+            <strong><papertitle>OpenAgents Platform</papertitle></strong>
+          </a>
+          <br>
+          <p>OpenAgents is an agent engineering platform for LLM-powered agents. Before the online service
+            stops, it gained <span style="color: red;">3.5K stars</span> on Github and has been used by <span
+              style="color: red;">7K+
+              users.</span> It has three built-in agents:
+          </p>
+          <li>
+            <strong>Data Agent</strong>: code interpreter augmented with data tools
+          </li>
+          <li>
+            <strong>Plugins Agent</strong>: 200+ plugins for daily life
+          </li>
+          <li>
+            <strong>Web Agent</strong>: autonomous web browsing
+          </li>
+          <br>
+          <a href="https://chat.xlang.ai">demo</a> |
+          <a href="https://github.com/xlang-ai/OpenAgents">code</a> |
+          <a href="https://docs.xlang.ai">docs</a> |
+          <a href="https://twitter.com/ChengZhoujun/status/1714343204148113860">twitter</a>
+        </td>
+      </tr>
 
-        <div class="pub-entry">
-          <div class="pub-body">
-            <div class="pub-badges">
-              <span class="venue-badge">Tech Report</span>
-              <span class="venue-badge seed-badge" aria-label="Seed">
-                <img src="files/seed-logo.svg" alt="Seed">
-              </span>
-            </div>
-            <a class="pub-title" style="color: #182B48;" href="https://arxiv.org/pdf/2608.24646">On-Policy Self-Distillation in Diffusion Models</a>
-            <!-- <div class="pub-authors">Wei Chow,&#8194;Xiongwei Zhu,&#8194;Lingdong Kong,&#8194;Bo Chen,&#8194;<b>Lei Zhang</b>,&#8194;Yongyuan Liang,&#8194;Xiaoxia Hou,&#8194;Ye Tian,&#8194;Xian Sun,&#8194;Yingshuo Wang,&#8194;Linfeng Li,&#8194;Shengqiong Wu,&#8194;Leigang Qu,&#8194;Feng Li,&#8194;Wei Liu,&#8194;Julian McAuley,&#8194;Tat-Seng Chua</div> -->
-            <div class="pub-authors">DiffusionOPSD Team</div>
-            <div class="pub-venue">arXiv preprint, 2026</div>
-            <!-- <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2604.04746">Paper</a>
-            </div> -->
-          </div>
-        </div>
+    </tbody>
+  </table> -->
 
-        <div class="pub-entry">
-          <div class="pub-body">
-            <div class="pub-badges">
-              <span class="venue-badge">ICLR 2025</span>
-            </div>
-            <a class="pub-title" style="color: #182B48;" href="https://iclr.cc/virtual/2025/poster/27973">LLaVA-MoD: Making LLaVA Tiny via MoE Knowledge Distillation</a>
-            <div class="pub-authors">Fangxun Shu&#42;,&#8194;Yue Liao&#42;,&#8194;<b>Lei Zhang&#42;</b>,&#8194;Le Zhuo,&#8194;Chenning Xu,&#8194;Guanghao Zhang,&#8194;Haonan Shi,&#8194;Weilong Dai,&#8194;Zhong Tao,&#8194;Zhelun Yu,&#8194;Wanggui He,&#8194;Siming Fu,&#8194;Haoyuan Li,&#8194;Si Liu,&#8194;Hongsheng Li,&#8194;Hao Jiang</div>
-            <div class="pub-venue">International Conference on Learning Representations (ICLR), 2025</div>
-            <!-- <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2604.04746">Paper</a>
-            </div> -->
-          </div>
-        </div>
-        
-        <div class="pub-entry">
-          <div class="pub-body">
-            <div class="pub-badges">
-              <span class="venue-badge">Tech Report</span>
-            </div>
-            <a class="pub-title" style="color: #182B48;" href="https://arxiv.org/pdf/2312.06720.pdf">Audio-Visual LLM for Video Understanding</a>
-            <div class="pub-authors">Fangxun Shu&#42;,&#8194;<b>Lei Zhang&#42;</b>,&#8194;Hao Jiang,&#8194;Cihang Xie</div>
-            <div class="pub-venue">arXiv preprint, 2024</div>
-            <!-- <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2604.04746">Paper</a>
-            </div> -->
-          </div>
-        </div>                                                                                                                                                                                                                                                                 
-        
-        <div class="pub-entry">
-          <div class="pub-body">
-            <div class="pub-badges">
-              <span class="venue-badge">Tech Report</span>
-            </div>
-            <a class="pub-title" style="color: #182B48;" href="https://arxiv.org/pdf/2312.06726.pdf">Filter &amp; Align: Leveraging Human Knowledge to Curate Image-Text Data</a>
-            <div class="pub-authors"><b>Lei Zhang</b>,&#8194;Fangxun Shu,&#8194;Tianyang Liu,&#8194;Sucheng Ren,&#8194;Hao Jiang,&#8194;Cihang Xie</div>
-            <div class="pub-venue">arXiv preprint, 2024</div>
-            <!-- <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2604.04746">Paper</a>
-            </div> -->
-          </div>
-        </div>
 
-        <div class="pub-entry">
-          <div class="pub-body">
-            <div class="pub-badges">
-              <span class="venue-badge">ICCV 2023</span>
-              <a class="venue-badge adobe-badge"
-                href="https://research.adobe.com/news/adobe-research-at-iccv-2023/"
-                target="_blank" rel="noopener" aria-label="Adobe Research">
-                <img src="files/adobe-logo.svg" alt="adobe">
-              </a>
-            </div>
-            <a class="pub-title" style="color: #182B48;" href="https://openaccess.thecvf.com/content/ICCV2023/papers/Zhang_Towards_Fairness-aware_Adversarial_Network_Pruning_ICCV_2023_paper.pdf">Towards Fairness-aware Adversarial Network Pruning</a>
-            <div class="pub-authors"><b>Lei Zhang</b>,&#8194;Zhibo Wang,&#8194;Xiaowei Dong,&#8194;Yunhe Feng,&#8194;Xiaoyi Pang,&#8194;Zhifei Zhang,&#8194;Kui Ren</div>
-            <div class="pub-venue">IEEE International Conference on Computer Vision (ICCV), 2023</div>
-            <!-- <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2604.04746">Paper</a>
-            </div> -->
-          </div>
-        </div>
+  <!--************************************* Awards *************************************************-->
+  <hr style="margin: 30px 0;">
 
-        <div class="pub-entry">
-          <div class="pub-body">
-            <div class="pub-badges">
-              <span class="venue-badge">CVPR 2023</span>
-              <span class="venue-badge award">Highlight</span>
-            </div>
-            <a class="pub-title" style="color: #182B48;" href="https://openaccess.thecvf.com/content/CVPR2023/papers/Zhang_Accelerating_Dataset_Distillation_via_Model_Augmentation_CVPR_2023_paper.pdf">Accelerating Dataset Distillation via Model Augmentation</a>
-            <div class="pub-authors"><b>Lei Zhang</b>,&#8194;Jie Zhang,&#8194;Bowen Lei,&#8194;Subhabrata Mukherjee,&#8194;Xiang Pan,&#8194;Bo Zhao,&#8194;Caiwen Ding,&#8194;Li Yao,&#8194;Dongkuan Xu</div>
-            <div class="pub-venue">IEEE / CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2023 · Highlight</div>
-            <!-- <div class="pub-links">
-              <a class="pub-link" href="https://arxiv.org/abs/2604.04746">Paper</a>
-            </div> -->
-          </div>
-        </div>      
+  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+    <tbody>
+      <tr>
+        <td>
+          <sectionheading>&nbsp;&nbsp;Services&nbsp;&&nbsp;Awards</sectionheading>
+        </td>
+      </tr>
+    </tbody>
+  </table>
 
-      <!-- <div  style="margin-top:3vh; text-align:left;"> -->
-        <!--Title-->
-        <!-- <div class="myheader">
-          <b>Experience</b>
-        </div> -->
+  <div class="svc-awards">
+    <h4>Services</h4>
+    <div class="svc-row">
+      <div class="svc-label">Reviewer</div>
+      <div class="svc-content">ICLR · NeurIPS · CVPR · ICCV · ECCV · ACL ARR</div>
+    </div>
+    <div class="svc-row">
+      <div class="svc-label">Teaching</div>
+      <div class="svc-content">Web Mining and Recommender Systems · Machine Learning for Music</div>
+    </div>
 
-        <!-- <div class="exp-entry">
-          <div class="exp-left">
-            <div class="exp-role">
-              <img src="files/nvidia-logo.png" style="width: 20px; height: 20px; border-radius: 4px; margin-right: 8px; vertical-align: middle;">
-              Research Intern · <a href="https://www.nvidia.com/en-us/research/">NVIDIA</a>
-            </div>
-            <div class="exp-mentor">Incoming Summer 2026</div>
-          </div>
-          <div class="exp-date">Feb. 2026 – Present</div>
-        </div> -->
+    <h4>Awards</h4>
+    <div class="award-row">
+      <div>Notable Reviewer Award, ICLR</div>
+      <div class="award-year">2025</div>
+    </div>
+    <div class="award-row">
+      <div>Xiaomi Scholarship (10,000 RMB)</div>
+      <div class="award-year">2023</div>
+    </div>
+  </div>
 
-        <!-- <div class="exp-entry">                                                                                                                                                                                                                                                      
-          <div class="exp-left">
-            <div class="exp-role">Research Intern · <a href="https://www.nvidia.com/en-us/research/">NVIDIA Research</a></div>
-            <div class="exp-mentor">Incoming Summer 2026</div>                                                                                                                                                                                                                       
-          </div>
-          <div class="exp-date">Feb. 2026 – Present</div>                                                                                                                                                                                                                            
-        </div>           -->
-                                                                                                                                                                                                                                                                                    
-        <!-- <div class="exp-entry">
-          <div class="exp-left">
-            <div class="exp-role">Research Scientist Intern · <a href="https://research.facebook.com/" class="exp-company">Meta MSL</a></div>
-            <div class="exp-mentor">                                                                                                                                                                                                                                                 
-              Mentor:
-              <a href="https://zechenghe.github.io/" style="color:#71797E;">ZeCheng He</a>,                                                                                                                                                                                          
-              <a href="https://potatotian.github.io/" style="color:#71797E;">Junjiao Tian</a>,                                                                                                                                                                                       
-              <a href="https://scholar.google.com/citations?user=Nb6ggPwAAAAJ&hl=en" style="color:#71797E;">Zhipeng Fan</a>                                                                                                                                                          
-            </div>                                                                                                                                                                                                                                                                   
-          </div>                                                                                                                                                                                                                                                                     
-          <div class="exp-date">Jun. – Dec. 2025</div>                                                                                                                                                                                                                               
-        </div>
 
-      </div> -->
+  <!-- ************************************* Miscellaneous *************************************************
+  <hr style="margin: 30px 0;">
 
-      <div  style="margin-top:3vh; text-align:left;">
-        <div class="myheader">
-          <b>Miscellaneous</b>
-        </div>
-        <p class="bio-text" style="color: #2D4A6B">
-          In my spare time, I am an avid reader, a dedicated foodie on a mission to find the best local eats, and a travel at heart. Find me on <a href="https://www.instagram.com/leiiicheung/">Instagram</a> for a glimpse into my adventures and quietly refined life!
-        </p>
-      </div>
+  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+    <tbody>
+      <tr>
+        <td>
+          <sectionheading>&nbsp;&nbsp;Miscellaneous</sectionheading>
+        </td>
+      </tr>
+    </tbody>
+  </table>
 
-      <br>
+  <table
+    style="width:100%;max-width:820px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;margin-top:5px;">
+    <tbody>
+        <td class="about-text" style="padding:8px 2.5%;width:100%;vertical-align:middle">
+          <p>
+            In my spare time, I am an avid reader, a dedicated foodie on a mission to find the best local eats, and a travel at heart. Find me on <a href="https://www.instagram.com/leiiicheung/">Instagram</a> 
+            for a glimpse into my adventures and quietly refined life!
+          </p>
+        </td>
+    </tbody>
+  </table> -->
 
-      <!-- Other people may like it too! -->
-      <div>
-        <p style="font-size:0.8em; float:right; color:#b5bec9;">
-          &#169; Copyright 2026 Lei Zhang.
-          Powered by <u> <a style="color:#b5bec9" target="_blank" rel="noopener" href="https://jekyllrb.com">Jekyll</a></u> with <u><a style="color:#b5bec9" rel="noopener" target="_blank" rel="noopener" href="https://github.com/pages-themes/minimal">minimal</a></u> theme.
-          Last updated in June 2026.
-        </p>
-      </div>
-      <!-- /.container -->
-      
-      <div style="display:none;">                                                                                                                                                                                                                                                  
-        <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=I6G39t4BiPvbjmHo4QPQidFChH3Te6-Vn8-NO2F3bnM&cl=ffffff&w=a"></script>                                                                                                                      
-      </div> 
 
+
+  <!--************************************* Beyond Academics *************************************************-->
+  <!-- <br>
+  <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+    <tbody>
+      <tr>
+        <td>
+          <sectionheading>&nbsp;&nbsp;Miscellanies</sectionheading>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div style="margin-left: 5%">
+    <p>
+      Beyond academics, I love exploring various cuisines and cooking (inspired by <a
+        href="https://www.youtube.com/channel/UCg0m_Ah8P_MQbnn77-vYnYw">@美食作家王刚</a>), and have fun with Dota2
+      (inspired by <a href="https://liquipedia.net/dota2/DD">@谢彬DD</a>). Additionally, I've been a fan of the
+      NBA and have enjoyed playing basketball ever since the Mavericks won the championship, largely due to my
+      admiration for Dirk Nowitzki.
+    </p>
+  </div> -->
+
+  <!--        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>-->
+  <!--            <td style="padding:10px;width:75%;vertical-align:middle">-->
+  <div style="margin-left: 5%">
+
+  </div>
+
+
+  <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+    <tbody>
+      <tr>
+        <td style="padding:0px">
+          <br>
+          <p style="text-align:right;font-size:small;">
+            <br>
+            Last update: December 2026
+            <br>
+          </p>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  </td>
+  </tr>
+  </table>
 </body>
-</html>
 
+</html>
