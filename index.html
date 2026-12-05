@@ -249,6 +249,108 @@
     .about-text li {
       margin-bottom: 3px;
     }
+    /* ==================== Elsewhere ==================== */
+
+    .elsewhere {
+      padding: 0 10px;
+      margin: 35px 0 60px;
+      box-sizing: border-box;
+    }
+    
+    .elsewhere h2 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    
+    .elsewhere-intro {
+      font-size: 14px;
+      font-style: italic;
+      color: #888;
+      margin: 0 0 36px;
+    }
+    
+    /* Gallery */
+    
+    .elsewhere-gallery {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 64px;
+      width: 100%;
+    }
+    
+    /* Photo dimensions */
+    
+    .travel-photo {
+      width: 100%;
+      min-width: 0;
+      margin: 0;
+    }
+    
+    .travel-photo.landscape {
+      max-width: 800px;
+    }
+    
+    .travel-photo.portrait {
+      max-width: 600px;
+    }
+    
+    .travel-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: none;
+      border-radius: 0;
+    }
+    
+    /* Captions */
+    
+    .travel-photo figcaption {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      margin-top: 16px;
+      text-align: center;
+    }
+    
+    .travel-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 17px;
+      font-style: italic;
+      font-weight: 400;
+      color: #444;
+      letter-spacing: 0.2px;
+    }
+    
+    .travel-location {
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #999;
+    }
+    
+    /* Mobile */
+    
+    @media (max-width: 600px) {
+      .elsewhere {
+        padding: 0 5px;
+      }
+    
+      .elsewhere-gallery {
+        gap: 40px;
+      }
+    
+      .travel-title {
+        font-size: 15px;
+      }
+    
+      .travel-location {
+        font-size: 10px;
+      }
+    }
   </style>
 
   <link rel="shortcut icon" href="images/apple-touch-ri-logo-white-120x120.png">
@@ -886,6 +988,145 @@
       </tr>
     </tbody>
   </table>
+
+    <!-- ==================== Elsewhere ==================== -->
+
+<hr style="margin: 35px 0;">
+
+<section class="elsewhere">
+
+  <h2>Elsewhere</h2>
+
+  <p class="elsewhere-intro">
+    The world passes through us as we pass through it.
+  </p>
+
+  <div class="elsewhere-gallery">
+
+    <!-- New York -->
+    <figure class="travel-photo portrait">
+      <img src="travel_spot/newyork_v.JPG"
+           alt="An artist sketching sculptures at the Met"
+           loading="lazy" decoding="async">
+      <figcaption>
+        <span class="travel-title">
+          The centuries stand still, while a hand begins again.
+        </span>
+        <span class="travel-location">
+          New York, USA
+        </span>
+      </figcaption>
+    </figure>
+
+    <!-- Washington -->
+    <figure class="travel-photo landscape">
+      <img src="travel_spot/washington_v.JPG"
+           alt="Library of Congress"
+           loading="lazy" decoding="async">
+      <figcaption>
+        <span class="travel-title">
+          The Grandeur of Civilization
+        </span>
+        <span class="travel-location">
+          Washington, D.C., USA
+        </span>
+      </figcaption>
+    </figure>
+
+    <!-- Sapporo -->
+    <figure class="travel-photo portrait">
+      <img src="travel_spot/sapporo_v.JPG"
+           alt="A snowy street in Sapporo"
+           loading="lazy" decoding="async">
+      <figcaption>
+        <span class="travel-title">
+          Winter Nostalgia
+        </span>
+        <span class="travel-location">
+          Sapporo, Japan
+        </span>
+      </figcaption>
+    </figure>
+
+    <!-- Stockholm -->
+    <figure class="travel-photo portrait">
+      <img src="travel_spot/stockholm_v.JPG"
+           alt="Stockholm cityscape"
+           loading="lazy" decoding="async">
+      <figcaption>
+        <span class="travel-title">
+          Northern Melancholy
+        </span>
+        <span class="travel-location">
+          Stockholm, Sweden
+        </span>
+      </figcaption>
+    </figure>
+
+    <!-- Malmö -->
+    <figure class="travel-photo portrait">
+      <img src="travel_spot/malmo_v.JPG"
+           alt="Historic architecture in Malmö"
+           loading="lazy" decoding="async">
+      <figcaption>
+        <span class="travel-title">
+          Faded Grandeur
+        </span>
+        <span class="travel-location">
+          Malmö, Sweden
+        </span>
+      </figcaption>
+    </figure>
+
+    <!-- Copenhagen -->
+    <figure class="travel-photo portrait">
+      <img src="travel_spot/copenhagen_v.JPG"
+           alt="Copenhagen waterfront at dusk"
+           loading="lazy" decoding="async">
+      <figcaption>
+        <span class="travel-title">
+          Those bygone days can still be revisited, some beauty remains well within reach.
+        </span>
+        <span class="travel-location">
+          Copenhagen, Denmark
+        </span>
+      </figcaption>
+    </figure>
+
+    <!-- Taipei -->
+    <figure class="travel-photo landscape">
+      <img src="travel_spot/taipei_v.JPG"
+           alt="Presidential Office Building in Taipei"
+           loading="lazy" decoding="async">
+      <figcaption>
+        <span class="travel-title">
+          Under the Formosan Sky
+        </span>
+        <span class="travel-location">
+          Taipei, Taiwan
+        </span>
+      </figcaption>
+    </figure>
+
+    <!-- La Jolla -->
+    <figure class="travel-photo portrait">
+      <img src="travel_spot/sandiego_v.JPG"
+           alt="An afternoon by the Pacific Ocean"
+           loading="lazy" decoding="async">
+      <figcaption>
+        <span class="travel-title">
+          The sea keeps moving, and for once, we need not.
+        </span>
+        <span class="travel-location">
+          La Jolla, California
+        </span>
+      </figcaption>
+    </figure>
+
+  </div>
+
+</section>
+  
   </td>
   </tr>
   </table>
